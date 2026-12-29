@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://martteulings.nl/sitemap.xml
